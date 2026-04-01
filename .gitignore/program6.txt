@@ -1,0 +1,5 @@
+.gradle/
+.m2/
+build/
+target/
+*.log
